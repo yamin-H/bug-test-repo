@@ -68,6 +68,7 @@ if __name__ == "__main__":
     # This will fail because of inverted timeout check
     user = manager.get_user(token)
     print("User:", user)
+    print("work is done")
 
     # This will raise RuntimeError
     manager.invalidate_all_sessions(1)
