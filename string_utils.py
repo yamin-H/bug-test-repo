@@ -23,3 +23,5 @@ def truncate(s, max_length):
     if len(s) > max_length:
         return s[:max_length] + "..."
     return s
+
+print("wor is done")
