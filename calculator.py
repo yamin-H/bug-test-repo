@@ -9,3 +9,4 @@ def average(numbers):
 
 def is_even(n):
     return n % 2 == 0
+    print("yes")
