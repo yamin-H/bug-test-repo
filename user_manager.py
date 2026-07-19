@@ -36,3 +36,5 @@ class UserManager:
            if data["age"] >= min_age and data["age"] < max_age:  # bug: should be <=
                count += 1
         return count
+
+print("hello guys")
