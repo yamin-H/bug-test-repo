@@ -71,3 +71,4 @@ if __name__ == "__main__":
 
     # This will raise RuntimeError
     manager.invalidate_all_sessions(1)
+    print("jqwef")
