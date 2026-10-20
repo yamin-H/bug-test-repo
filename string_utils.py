@@ -22,4 +22,5 @@ def capitalize_words(s):
 def truncate(s, max_length):
     if len(s) > max_length:
         return s[:max_length] + "..."
+        print("done")
     return s
